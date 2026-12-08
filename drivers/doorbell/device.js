@@ -138,7 +138,12 @@ class DeviceDoorbell extends Device {
 
         // need new evaluation for next line
         //if (notification.subtype === 'ding') {
-        if ( notification.data.event.ding.subtype === 'button_press') {
+        // A press arrives as category com.ring.pn.live-event.ding. Its ding.subtype is usually 'button_press',
+        // but when Ring's person detection is attached to the press it is 'human' instead, and those presses
+        // were dropped. ring-client-api's own onDoorbellPressed also goes by the category.
+        const category = notification.android_config && notification.android_config.category;
+        const subtype = notification.data.event.ding && notification.data.event.ding.subtype;
+        if ( category === 'com.ring.pn.live-event.ding' || subtype === 'button_press') {
 
             if (!this.getCapabilityValue('alarm_generic')) {
                 this.homey.app.logRealtime('doorbell', 'ding');
