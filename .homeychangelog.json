@@ -788,5 +788,18 @@
     "no": "Ved paring vises nå den faktiske årsaken når Ring-kontoen ikke kunne lastes (f.eks. når kontoen ikke har noen steder), i stedet for en teknisk feil",
     "pl": "Podczas parowania wyświetlany jest teraz rzeczywisty powód, gdy nie udało się załadować konta Ring (np. gdy konto nie ma żadnych lokalizacji), zamiast błędu technicznego",
     "sv": "Vid parkoppling visas nu den faktiska orsaken när Ring-kontot inte kunde läsas in (t.ex. när kontot inte har några platser), i stället för ett tekniskt fel"
+    },
+  "2.14.33": {
+    "en": "Fixed doorbell presses sometimes not being detected",
+    "da": "Rettet: tryk på dørklokken blev nogle gange ikke registreret",
+    "de": "Behoben: Türklingeldrücke wurden manchmal nicht erkannt",
+    "es": "Corregido: a veces no se detectaban las pulsaciones del timbre",
+    "fr": "Correction : les appuis sur la sonnette n'étaient parfois pas détectés",
+    "it": "Corretto: a volte la pressione del campanello non veniva rilevata",
+    "ko": "초인종 누름이 가끔 감지되지 않던 문제 수정",
+    "nl": "Het indrukken van de deurbel werd soms niet gedetecteerd, opgelost",
+    "no": "Rettet: trykk på dørklokken ble noen ganger ikke registrert",
+    "pl": "Naprawiono: naciśnięcie dzwonka czasami nie było wykrywane",
+    "sv": "Åtgärdat: tryck på dörrklockan registrerades ibland inte"
   }
 }

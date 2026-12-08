@@ -1,6 +1,6 @@
 {
   "id": "com.amazon.ring",
-  "version": "2.14.32",
+  "version": "2.14.33",
   "compatibility": ">=12.11.0",
   "platforms": [
     "local"
