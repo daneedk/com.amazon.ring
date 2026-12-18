@@ -76,6 +76,19 @@
       },
       "children": [
         {
+          "id": "allowMechanicalChime",
+          "type": "checkbox",
+          "value": false,
+          "label": {
+            "en": "Allow Flows to control a wired mechanical chime",
+            "nl": "Bedrade mechanische gong bedienen via Flows"
+          },
+          "hint": {
+            "en": "Only enable this if a working mechanical chime is wired to this Battery Doorbell. Flows switch the Ring chime type between Mechanical and None.",
+            "nl": "Zet dit alleen aan als een werkende mechanische gong op deze Battery Doorbell is aangesloten. Flows wisselen het type binnendeurbel tussen Mechanisch en Geen."
+          }
+        },
+        {
           "id": "useMotionDetection",
           "type": "checkbox",
           "value": true,
