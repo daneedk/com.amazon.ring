@@ -1,6 +1,14 @@
 {
   "conditions": [
     {
+      "id": "gong_enabled",
+      "title": {
+        "en": "The mechanical chime is !{{enabled|disabled}}",
+        "nl": "De mechanische gong is !{{ingeschakeld|uitgeschakeld}}"
+      },
+      "args": []
+    },
+    {
       "id": "alarm_generic",
       "title": {
         "en": "The doorbell is !{{ |not }}ringing",
@@ -20,6 +28,22 @@
     }
   ],
   "actions": [
+    {
+      "id": "gong_on",
+      "title": {
+        "en": "Enable the mechanical chime",
+        "nl": "Mechanische gong inschakelen"
+      },
+      "args": []
+    },
+    {
+      "id": "gong_off",
+      "title": {
+        "en": "Disable the mechanical chime",
+        "nl": "Mechanische gong uitschakelen"
+      },
+      "args": []
+    },
     {
       "id": "ring_grab_snapshot",
       "title": {

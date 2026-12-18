@@ -18,6 +18,14 @@ class DriverDoorbell extends Driver {
                 })
         }
 
+        const chime = require('./mechanical-chime')(this.homey.app);
+        this.homey.flow.getConditionCard('gong_enabled')
+            .registerRunListener(({ device }) => chime(device));
+        this.homey.flow.getActionCard('gong_on')
+            .registerRunListener(({ device }) => chime(device, true));
+        this.homey.flow.getActionCard('gong_off')
+            .registerRunListener(({ device }) => chime(device, false));
+
         this.homey.flow.getActionCard('ring_grab_snapshot')
             .registerRunListener((args, state) => args.device.grabImage());
 
