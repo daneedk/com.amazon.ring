@@ -814,5 +814,18 @@
     "no": "• Appen bruker nå den nye ring-client-api 15.0.1 • Gjenoppretter seg bedre etter midlertidige Ring-avbrudd og innloggingsfeil",
     "pl": "• Aplikacja korzysta teraz z nowego ring-client-api 15.0.1 • Lepiej radzi sobie po tymczasowych awariach Ring i błędach logowania",
     "sv": "• Appen använder nu nya ring-client-api 15.0.1 • Återhämtar sig bättre efter tillfälliga Ring-avbrott och inloggningsfel"
+  },
+  "2.15.1": {
+    "en": "Fixed live video not working on the Ring Doorbell Elite",
+    "da": "Rettet: livevideo fungerede ikke på Ring Doorbell Elite",
+    "de": "Behoben: Live-Video funktionierte nicht bei der Ring Doorbell Elite",
+    "es": "Corregido: el vídeo en directo no funcionaba en el Ring Doorbell Elite",
+    "fr": "Correction : la vidéo en direct ne fonctionnait pas sur la Ring Doorbell Elite",
+    "it": "Corretto: il video in diretta non funzionava su Ring Doorbell Elite",
+    "ko": "Ring Doorbell Elite에서 실시간 영상이 작동하지 않던 문제 수정",
+    "nl": "Live video werkte niet op de Ring Doorbell Elite, opgelost",
+    "no": "Rettet: live video fungerte ikke på Ring Doorbell Elite",
+    "pl": "Naprawiono: wideo na żywo nie działało w Ring Doorbell Elite",
+    "sv": "Åtgärdat: livevideo fungerade inte på Ring Doorbell Elite"
   }
 }
