@@ -1,0 +1,23 @@
+line 9273 patched from:
+
+const http_ece_1 = __importDefault(__nccwpck_require__(59528));
+
+to:
+
+// PATCHED (http_ece >= 1.2.2 is an ES module without a default export): check again after every new bundle
+// const http_ece_1 = __importDefault(__nccwpck_require__(59528));
+const http_ece_1 = { "default": __nccwpck_require__(59528) };
+
+
+What it does:
+Ring push messages (doorbell presses, motion) arrive encrypted. push-receiver decrypts them with
+the http_ece package. Since version 1.2.2, http_ece is an ES module without a default export, but
+push-receiver still asks for that default export in the bundle and gets undefined. Every push message then fails with:
+  TypeError: Cannot read properties of undefined (reading 'decrypt')
+The patch passes the http_ece module on directly, so decrypt is found again.
+
+After every new bundle:
+- Search for "http_ece_1 =", because the line number and the module number (59528) can change.
+- The patch is no longer needed once push-receiver or the bundler handles this itself.
+
+Applied to: ring-client-api 15.0.1, push-receiver 4.4.0 (24-12-2026)
